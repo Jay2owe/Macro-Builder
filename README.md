@@ -1,6 +1,6 @@
 # Macro Builder
 
-[**Fiji guide**](docs/FIJI.md) - Build and replay an image filter. [Read results](docs/FIJI.md#read-and-save-results) | [Automation](docs/FIJI.md#automation)
+[**Fiji guide**](docs/FIJI.md) - Build and replay an image filter. [Read results](docs/FIJI.md#read-and-save-results) | [Automation](docs/FIJI.md#automation) | [Numerical results and CSV](docs/Analysis.md)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21633369.svg)](https://doi.org/10.5281/zenodo.21633369)
 

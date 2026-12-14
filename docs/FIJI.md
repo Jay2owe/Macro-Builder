@@ -2,7 +2,7 @@
 
 Build and replay an image filter.
 
-[Run in Fiji](#run-in-fiji) | [Read and save results](#read-and-save-results) | [Worked example](#worked-example) | [Automation](#automation)
+[Run in Fiji](#run-in-fiji) | [Read and save results](#read-and-save-results) | [Worked example](#worked-example) | [Automation](#automation) | [Numerical results and CSV](Analysis.md)
 
 ## Install
 
@@ -34,7 +34,19 @@ Open the processed _MacroBuilder.tif beside the original. Match each source or s
 
 Apply a smoothing filter to a noisy image. Run the saved macro on a folder with two copies. Compare the two output TIFFs and their run records.
 
+### Example output
+
+One eight-by-eight square fills 64 of 1024 pixels. Expect one object, mean area 64 and coverage 0.0625 or 6.25%. This counts an existing mask without running a macro batch.
+
+| Objects | Mean area | Foreground | Coverage |
+| --- | --- | --- | --- |
+| 1 | 64 | 64 | 0.062500 |
+
+[Reproduce this table with the practice script](Analysis.md#worked-example).
+
 ## Automation
+
+[Run a self-contained Groovy example and export measurements](Analysis.md).
 
 Open **Plugins > New > Macro** in Fiji. Replace the macro file, input directory and destination with your own paths. Paste the command and choose **Run**.
 
